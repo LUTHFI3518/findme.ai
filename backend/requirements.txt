@@ -1,0 +1,10 @@
+face-recognition
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+fastapi
+uvicorn
+python-multipart
+Pillow
+numpy
+opencv-python
